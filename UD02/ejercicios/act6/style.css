@@ -1,0 +1,42 @@
+.marco{
+    width: 240px;
+    height: 230px;
+    position: relative;
+    border: solid 1px red;
+}
+
+h2{
+    color: white;
+    background-color: black;
+    margin: 0;
+    padding: 2px;
+    position: absolute;
+}
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.top{
+    top: 5px;
+    left: 5px;
+    right: 5px;
+}
+
+.bottom{
+    bottom: 5px;
+    left: 5px;
+    right: 5px; 
+}
+.left{
+    top: 5px;
+    left: 5px;
+    writing-mode:vertical-rl;
+    text-orientation: upright;
+}
+.rigth{
+    top: 5px;
+    right: 5px;
+    bottom: 5px;
+    writing-mode: vertical-lr;
+}
