@@ -1,0 +1,114 @@
+:root {
+    --violeta-oscuro: rgb(54, 43, 91);
+    --gris: rgb(112, 119, 135);
+    --violeta-claro: rgb(195, 177, 235);
+    --borde: 2px solid rgba(145, 124, 190, 0.45);
+}
+
+body {
+    min-height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #7775c9 0%, #bd83c2 48%, #75a9d4 100%);
+    color: var(--violeta-oscuro);
+}
+
+article {
+    padding: 5px;
+    background-color: rgba(255, 255, 255, 0.685);
+    border-radius: 2em;
+    margin: 2em;
+    
+}
+
+header {
+text-align: right;
+padding-right: 1em;
+border-bottom: 1px solid blueviolet;
+padding-bottom: 10px;
+}
+
+h1 {
+    font-size: 1.9em;
+}
+
+.fecha {
+    font-size: 9;
+}
+
+.tiempo-actual {
+
+}
+
+.temperatura {
+
+}
+
+.valor {
+    font-weight: bold;
+    font-size: 5em;
+}
+
+.estado {
+
+}
+
+.imagen-tiempo {
+        width: 100px;
+}
+
+.imagen-tiempo img {
+
+}
+
+.detalles {
+
+}
+
+.detalles p {
+
+}
+
+.detalles strong {
+
+}
+
+.prevision {
+
+}
+
+.prevision h2 {
+
+}
+
+.capsula{
+
+}
+
+table {
+
+}
+
+th {
+
+}
+
+td{
+
+}
+
+td:not(:last-child), th:not(:last-child) {
+    
+}
+
+.iconos img {
+
+}
+
+.maximas {
+
+}
+
+.minimas {
+
+}
